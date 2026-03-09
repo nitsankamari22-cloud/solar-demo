@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3:*)",
+      "Bash(grep:*)",
+      "Bash(ps:*)",
+      "Bash(open:*)",
+      "Bash(ls:*)",
+      "Bash(curl:*)",
+      "Bash(export:*)",
+      "Bash(bash:*)",
+      "WebFetch(domain:clearpermit.co.il)"
+    ]
+  }
+}

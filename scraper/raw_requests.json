@@ -1,0 +1,1611 @@
+[
+  {
+    "url": "https://wabi-west-europe-api.analysis.windows.net/public/reports/conceptualschema",
+    "method": "POST",
+    "body": {
+      "modelIds": [
+        6914316
+      ]
+    },
+    "headers": {
+      "accept": "application/json, text/plain, */*",
+      "activityid": "791a82ec-b84c-4c63-aeb1-ab4f7a982b9f",
+      "content-type": "application/json;charset=UTF-8",
+      "origin": "https://app.powerbi.com",
+      "referer": "https://app.powerbi.com/",
+      "requestid": "3a255499-55d4-118c-e913-b14e77099265",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36",
+      "x-powerbi-resourcekey": "3a08f049-6ad8-4be4-9ee1-44ed2fdae954",
+      "sec-ch-ua": "\"Chromium\";v=\"145\", \"Not:A-Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    }
+  },
+  {
+    "url": "https://wabi-west-europe-api.analysis.windows.net/public/reports/querydata?synchronous=true",
+    "method": "POST",
+    "body": {
+      "version": "1.0.0",
+      "queries": [
+        {
+          "Query": {
+            "Commands": [
+              {
+                "SemanticQueryDataShapeCommand": {
+                  "Query": {
+                    "Version": 2,
+                    "From": [
+                      {
+                        "Name": "m",
+                        "Entity": "Measures (2)",
+                        "Type": 0
+                      }
+                    ],
+                    "Select": [
+                      {
+                        "Measure": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Source": "m"
+                            }
+                          },
+                          "Property": "MaxDataASK"
+                        },
+                        "Name": "Measures (2).MaxDataASK",
+                        "NativeReferenceName": "MaxDataASK"
+                      }
+                    ]
+                  },
+                  "Binding": {
+                    "Primary": {
+                      "Groupings": [
+                        {
+                          "Projections": [
+                            0
+                          ]
+                        }
+                      ]
+                    },
+                    "DataReduction": {
+                      "DataVolume": 3,
+                      "Primary": {
+                        "Top": {}
+                      }
+                    },
+                    "Version": 1
+                  },
+                  "ExecutionMetricsKind": 1
+                }
+              }
+            ]
+          },
+          "CacheKey": "{\"Commands\":[{\"SemanticQueryDataShapeCommand\":{\"Query\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"Measures (2)\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"MaxDataASK\"},\"Name\":\"Measures (2).MaxDataASK\",\"NativeReferenceName\":\"MaxDataASK\"}]},\"Binding\":{\"Primary\":{\"Groupings\":[{\"Projections\":[0]}]},\"DataReduction\":{\"DataVolume\":3,\"Primary\":{\"Top\":{}}},\"Version\":1},\"ExecutionMetricsKind\":1}}]}",
+          "QueryId": "",
+          "ApplicationContext": {
+            "DatasetId": "37122b7c-0eef-4b6a-b052-a2efa26d39f7",
+            "Sources": [
+              {
+                "ReportId": "6c9253d8-e5cf-4bb5-84fc-86387d3742e1",
+                "VisualId": "f0453b0876ee6c7077f3"
+              }
+            ]
+          }
+        }
+      ],
+      "cancelQueries": [],
+      "modelId": 6914316
+    },
+    "headers": {
+      "accept": "application/json, text/plain, */*",
+      "activityid": "3b241965-d661-002b-2462-b8c84ccd8ee5",
+      "content-type": "application/json;charset=UTF-8",
+      "origin": "https://app.powerbi.com",
+      "referer": "https://app.powerbi.com/",
+      "requestid": "787039e2-3b32-9045-8603-28e9f970642c",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36",
+      "x-powerbi-resourcekey": "3a08f049-6ad8-4be4-9ee1-44ed2fdae954",
+      "sec-ch-ua": "\"Chromium\";v=\"145\", \"Not:A-Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    }
+  },
+  {
+    "url": "https://wabi-west-europe-api.analysis.windows.net/public/reports/querydata?synchronous=true",
+    "method": "POST",
+    "body": {
+      "version": "1.0.0",
+      "queries": [
+        {
+          "Query": {
+            "Commands": [
+              {
+                "SemanticQueryDataShapeCommand": {
+                  "Query": {
+                    "Version": 2,
+                    "From": [
+                      {
+                        "Name": "ל",
+                        "Entity": "למס",
+                        "Type": 0
+                      },
+                      {
+                        "Name": "m",
+                        "Entity": "Measures (2)",
+                        "Type": 0
+                      }
+                    ],
+                    "Select": [
+                      {
+                        "Column": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Source": "ל"
+                            }
+                          },
+                          "Property": "שם מחוז"
+                        },
+                        "Name": "למס.שם מחוז",
+                        "NativeReferenceName": "(לפי הלמ\"ס) מחוז"
+                      },
+                      {
+                        "Column": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Source": "ל"
+                            }
+                          },
+                          "Property": "שם יישוב"
+                        },
+                        "Name": "למס.שם יישוב",
+                        "NativeReferenceName": " יישוב"
+                      },
+                      {
+                        "Measure": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Source": "m"
+                            }
+                          },
+                          "Property": "DC_Ans_Public"
+                        },
+                        "Name": "Measures (2).DC_Public",
+                        "NativeReferenceName": "הספק"
+                      }
+                    ],
+                    "Where": [
+                      {
+                        "Condition": {
+                          "Not": {
+                            "Expression": {
+                              "In": {
+                                "Expressions": [
+                                  {
+                                    "Column": {
+                                      "Expression": {
+                                        "SourceRef": {
+                                          "Source": "ל"
+                                        }
+                                      },
+                                      "Property": "שם יישוב"
+                                    }
+                                  }
+                                ],
+                                "Values": [
+                                  [
+                                    {
+                                      "Literal": {
+                                        "Value": "null"
+                                      }
+                                    }
+                                  ],
+                                  [
+                                    {
+                                      "Literal": {
+                                        "Value": "'רשות פלסטינאית'"
+                                      }
+                                    }
+                                  ],
+                                  [
+                                    {
+                                      "Literal": {
+                                        "Value": "'מחלק היסטורי'"
+                                      }
+                                    }
+                                  ]
+                                ]
+                              }
+                            }
+                          }
+                        }
+                      }
+                    ],
+                    "OrderBy": [
+                      {
+                        "Direction": 1,
+                        "Expression": {
+                          "Column": {
+                            "Expression": {
+                              "SourceRef": {
+                                "Source": "ל"
+                              }
+                            },
+                            "Property": "שם יישוב"
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "Binding": {
+                    "Primary": {
+                      "Groupings": [
+                        {
+                          "Projections": [
+                            0,
+                            1,
+                            2
+                          ]
+                        }
+                      ]
+                    },
+                    "DataReduction": {
+                      "DataVolume": 3,
+                      "Primary": {
+                        "Window": {
+                          "Count": 500
+                        }
+                      }
+                    },
+                    "Version": 1
+                  },
+                  "ExecutionMetricsKind": 1
+                }
+              }
+            ]
+          },
+          "CacheKey": "{\"Commands\":[{\"SemanticQueryDataShapeCommand\":{\"Query\":{\"Version\":2,\"From\":[{\"Name\":\"ל\",\"Entity\":\"למס\",\"Type\":0},{\"Name\":\"m\",\"Entity\":\"Measures (2)\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"ל\"}},\"Property\":\"שם מחוז\"},\"Name\":\"למס.שם מחוז\",\"NativeReferenceName\":\"(לפי הלמ\\\"ס) מחוז\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"ל\"}},\"Property\":\"שם יישוב\"},\"Name\":\"למס.שם יישוב\",\"NativeReferenceName\":\" יישוב\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"DC_Ans_Public\"},\"Name\":\"Measures (2).DC_Public\",\"NativeReferenceName\":\"הספק\"}],\"Where\":[{\"Condition\":{\"Not\":{\"Expression\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"ל\"}},\"Property\":\"שם יישוב\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"null\"}}],[{\"Literal\":{\"Value\":\"'רשות פלסטינאית'\"}}],[{\"Literal\":{\"Value\":\"'מחלק היסטורי'\"}}]]}}}}}],\"OrderBy\":[{\"Direction\":1,\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"ל\"}},\"Property\":\"שם יישוב\"}}}]},\"Binding\":{\"Primary\":{\"Groupings\":[{\"Projections\":[0,1,2]}]},\"DataReduction\":{\"DataVolume\":3,\"Primary\":{\"Window\":{\"Count\":500}}},\"Version\":1},\"ExecutionMetricsKind\":1}}]}",
+          "QueryId": "",
+          "ApplicationContext": {
+            "DatasetId": "37122b7c-0eef-4b6a-b052-a2efa26d39f7",
+            "Sources": [
+              {
+                "ReportId": "6c9253d8-e5cf-4bb5-84fc-86387d3742e1",
+                "VisualId": "6b5668ec6c916d789d5e"
+              }
+            ]
+          }
+        }
+      ],
+      "cancelQueries": [],
+      "modelId": 6914316
+    },
+    "headers": {
+      "accept": "application/json, text/plain, */*",
+      "activityid": "3b241965-d661-002b-2462-b8c84ccd8ee5",
+      "content-type": "application/json;charset=UTF-8",
+      "origin": "https://app.powerbi.com",
+      "referer": "https://app.powerbi.com/",
+      "requestid": "7fa241c0-5d3f-8fd7-3a2d-11516d8d729f",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36",
+      "x-powerbi-resourcekey": "3a08f049-6ad8-4be4-9ee1-44ed2fdae954",
+      "sec-ch-ua": "\"Chromium\";v=\"145\", \"Not:A-Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    }
+  },
+  {
+    "url": "https://wabi-west-europe-api.analysis.windows.net/public/reports/querydata?synchronous=true",
+    "method": "POST",
+    "body": {
+      "version": "1.0.0",
+      "queries": [
+        {
+          "Query": {
+            "Commands": [
+              {
+                "SemanticQueryDataShapeCommand": {
+                  "Query": {
+                    "Version": 2,
+                    "From": [
+                      {
+                        "Name": "ת",
+                        "Entity": "תשובת מחלק",
+                        "Type": 0
+                      },
+                      {
+                        "Name": "ט",
+                        "Entity": "טכנולוגיות",
+                        "Type": 0
+                      }
+                    ],
+                    "Select": [
+                      {
+                        "Column": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Source": "ת"
+                            }
+                          },
+                          "Property": "תשובת מחלק"
+                        },
+                        "Name": "תשובת מחלק.תשובת מחלק"
+                      },
+                      {
+                        "Aggregation": {
+                          "Expression": {
+                            "Column": {
+                              "Expression": {
+                                "SourceRef": {
+                                  "Source": "ת"
+                                }
+                              },
+                              "Property": "DC_P"
+                            }
+                          },
+                          "Function": 0
+                        },
+                        "Name": "Sum(תשובת מחלק.DC_P)",
+                        "NativeReferenceName": "הספק"
+                      }
+                    ],
+                    "Where": [
+                      {
+                        "Condition": {
+                          "Not": {
+                            "Expression": {
+                              "Comparison": {
+                                "ComparisonKind": 0,
+                                "Left": {
+                                  "HierarchyLevel": {
+                                    "Expression": {
+                                      "Hierarchy": {
+                                        "Expression": {
+                                          "SourceRef": {
+                                            "Source": "ת"
+                                          }
+                                        },
+                                        "Hierarchy": "אגף רשת Hierarchy"
+                                      }
+                                    },
+                                    "Level": "מרכז ביצוע"
+                                  }
+                                },
+                                "Right": {
+                                  "Literal": {
+                                    "Value": "null"
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "Condition": {
+                          "Not": {
+                            "Expression": {
+                              "In": {
+                                "Expressions": [
+                                  {
+                                    "Column": {
+                                      "Expression": {
+                                        "SourceRef": {
+                                          "Source": "ת"
+                                        }
+                                      },
+                                      "Property": "אגף רשת"
+                                    }
+                                  }
+                                ],
+                                "Values": [
+                                  [
+                                    {
+                                      "Literal": {
+                                        "Value": "'.'"
+                                      }
+                                    }
+                                  ]
+                                ]
+                              }
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "Condition": {
+                          "Not": {
+                            "Expression": {
+                              "In": {
+                                "Expressions": [
+                                  {
+                                    "Column": {
+                                      "Expression": {
+                                        "SourceRef": {
+                                          "Source": "ת"
+                                        }
+                                      },
+                                      "Property": "תשובת מחלק"
+                                    }
+                                  }
+                                ],
+                                "Values": [
+                                  [
+                                    {
+                                      "Literal": {
+                                        "Value": "'שלילית'"
+                                      }
+                                    }
+                                  ]
+                                ]
+                              }
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "Condition": {
+                          "In": {
+                            "Expressions": [
+                              {
+                                "Column": {
+                                  "Expression": {
+                                    "SourceRef": {
+                                      "Source": "ט"
+                                    }
+                                  },
+                                  "Property": "רמה 1"
+                                }
+                              }
+                            ],
+                            "Values": [
+                              [
+                                {
+                                  "Literal": {
+                                    "Value": "'מתחדשות'"
+                                  }
+                                }
+                              ]
+                            ]
+                          }
+                        }
+                      }
+                    ],
+                    "OrderBy": [
+                      {
+                        "Direction": 1,
+                        "Expression": {
+                          "Column": {
+                            "Expression": {
+                              "SourceRef": {
+                                "Source": "ת"
+                              }
+                            },
+                            "Property": "תשובת מחלק"
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "Binding": {
+                    "Primary": {
+                      "Groupings": [
+                        {
+                          "Projections": [
+                            0,
+                            1
+                          ]
+                        }
+                      ]
+                    },
+                    "DataReduction": {
+                      "DataVolume": 4,
+                      "Primary": {
+                        "Window": {
+                          "Count": 1000
+                        }
+                      }
+                    },
+                    "Version": 1
+                  },
+                  "ExecutionMetricsKind": 1
+                }
+              }
+            ]
+          },
+          "CacheKey": "{\"Commands\":[{\"SemanticQueryDataShapeCommand\":{\"Query\":{\"Version\":2,\"From\":[{\"Name\":\"ת\",\"Entity\":\"תשובת מחלק\",\"Type\":0},{\"Name\":\"ט\",\"Entity\":\"טכנולוגיות\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"ת\"}},\"Property\":\"תשובת מחלק\"},\"Name\":\"תשובת מחלק.תשובת מחלק\"},{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"ת\"}},\"Property\":\"DC_P\"}},\"Function\":0},\"Name\":\"Sum(תשובת מחלק.DC_P)\",\"NativeReferenceName\":\"הספק\"}],\"Where\":[{\"Condition\":{\"Not\":{\"Expression\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"HierarchyLevel\":{\"Expression\":{\"Hierarchy\":{\"Expression\":{\"SourceRef\":{\"Source\":\"ת\"}},\"Hierarchy\":\"אגף רשת Hierarchy\"}},\"Level\":\"מרכז ביצוע\"}},\"Right\":{\"Literal\":{\"Value\":\"null\"}}}}}}},{\"Condition\":{\"Not\":{\"Expression\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"ת\"}},\"Property\":\"אגף רשת\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"'.'\"}}]]}}}}},{\"Condition\":{\"Not\":{\"Expression\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"ת\"}},\"Property\":\"תשובת מחלק\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"'שלילית'\"}}]]}}}}},{\"Condition\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"ט\"}},\"Property\":\"רמה 1\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"'מתחדשות'\"}}]]}}}],\"OrderBy\":[{\"Direction\":1,\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"ת\"}},\"Property\":\"תשובת מחלק\"}}}]},\"Binding\":{\"Primary\":{\"Groupings\":[{\"Projections\":[0,1]}]},\"DataReduction\":{\"DataVolume\":4,\"Primary\":{\"Window\":{\"Count\":1000}}},\"Version\":1},\"ExecutionMetricsKind\":1}}]}",
+          "QueryId": "",
+          "ApplicationContext": {
+            "DatasetId": "37122b7c-0eef-4b6a-b052-a2efa26d39f7",
+            "Sources": [
+              {
+                "ReportId": "6c9253d8-e5cf-4bb5-84fc-86387d3742e1",
+                "VisualId": "bc547bb61a331097150a"
+              }
+            ]
+          }
+        }
+      ],
+      "cancelQueries": [],
+      "modelId": 6914316
+    },
+    "headers": {
+      "accept": "application/json, text/plain, */*",
+      "activityid": "3b241965-d661-002b-2462-b8c84ccd8ee5",
+      "content-type": "application/json;charset=UTF-8",
+      "origin": "https://app.powerbi.com",
+      "referer": "https://app.powerbi.com/",
+      "requestid": "e5e90932-31e3-a956-2f67-033c27f24120",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36",
+      "x-powerbi-resourcekey": "3a08f049-6ad8-4be4-9ee1-44ed2fdae954",
+      "sec-ch-ua": "\"Chromium\";v=\"145\", \"Not:A-Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    }
+  },
+  {
+    "url": "https://wabi-west-europe-api.analysis.windows.net/public/reports/querydata?synchronous=true",
+    "method": "POST",
+    "body": {
+      "version": "1.0.0",
+      "queries": [
+        {
+          "Query": {
+            "Commands": [
+              {
+                "SemanticQueryDataShapeCommand": {
+                  "Query": {
+                    "Version": 2,
+                    "From": [
+                      {
+                        "Name": "ת",
+                        "Entity": "תשובת מחלק",
+                        "Type": 0
+                      },
+                      {
+                        "Name": "m",
+                        "Entity": "Measures (2)",
+                        "Type": 0
+                      }
+                    ],
+                    "Select": [
+                      {
+                        "Column": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Source": "ת"
+                            }
+                          },
+                          "Property": "תשובת מחלק"
+                        },
+                        "Name": "תשובת מחלק.תשובת המחלק"
+                      },
+                      {
+                        "Measure": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Source": "m"
+                            }
+                          },
+                          "Property": "DC_Ans_Public"
+                        },
+                        "Name": "Measures (2).DC_Public",
+                        "NativeReferenceName": "הספק"
+                      }
+                    ],
+                    "OrderBy": [
+                      {
+                        "Direction": 2,
+                        "Expression": {
+                          "Measure": {
+                            "Expression": {
+                              "SourceRef": {
+                                "Source": "m"
+                              }
+                            },
+                            "Property": "DC_Ans_Public"
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "Binding": {
+                    "Primary": {
+                      "Groupings": [
+                        {
+                          "Projections": [
+                            0,
+                            1
+                          ]
+                        }
+                      ]
+                    },
+                    "DataReduction": {
+                      "DataVolume": 3,
+                      "Primary": {
+                        "Top": {}
+                      }
+                    },
+                    "Version": 1
+                  },
+                  "ExecutionMetricsKind": 1
+                }
+              }
+            ]
+          },
+          "CacheKey": "{\"Commands\":[{\"SemanticQueryDataShapeCommand\":{\"Query\":{\"Version\":2,\"From\":[{\"Name\":\"ת\",\"Entity\":\"תשובת מחלק\",\"Type\":0},{\"Name\":\"m\",\"Entity\":\"Measures (2)\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"ת\"}},\"Property\":\"תשובת מחלק\"},\"Name\":\"תשובת מחלק.תשובת המחלק\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"DC_Ans_Public\"},\"Name\":\"Measures (2).DC_Public\",\"NativeReferenceName\":\"הספק\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"DC_Ans_Public\"}}}]},\"Binding\":{\"Primary\":{\"Groupings\":[{\"Projections\":[0,1]}]},\"DataReduction\":{\"DataVolume\":3,\"Primary\":{\"Top\":{}}},\"Version\":1},\"ExecutionMetricsKind\":1}}]}",
+          "QueryId": "",
+          "ApplicationContext": {
+            "DatasetId": "37122b7c-0eef-4b6a-b052-a2efa26d39f7",
+            "Sources": [
+              {
+                "ReportId": "6c9253d8-e5cf-4bb5-84fc-86387d3742e1",
+                "VisualId": "7723aaa858196ed440f2"
+              }
+            ]
+          }
+        }
+      ],
+      "cancelQueries": [],
+      "modelId": 6914316
+    },
+    "headers": {
+      "accept": "application/json, text/plain, */*",
+      "activityid": "3b241965-d661-002b-2462-b8c84ccd8ee5",
+      "content-type": "application/json;charset=UTF-8",
+      "origin": "https://app.powerbi.com",
+      "referer": "https://app.powerbi.com/",
+      "requestid": "386f05af-d968-2fd6-2c96-184446241bb7",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36",
+      "x-powerbi-resourcekey": "3a08f049-6ad8-4be4-9ee1-44ed2fdae954",
+      "sec-ch-ua": "\"Chromium\";v=\"145\", \"Not:A-Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    }
+  },
+  {
+    "url": "https://wabi-west-europe-api.analysis.windows.net/public/reports/querydata?synchronous=true",
+    "method": "POST",
+    "body": {
+      "version": "1.0.0",
+      "queries": [
+        {
+          "Query": {
+            "Commands": [
+              {
+                "SemanticQueryDataShapeCommand": {
+                  "Query": {
+                    "Version": 2,
+                    "From": [
+                      {
+                        "Name": "m",
+                        "Entity": "Measures (2)",
+                        "Type": 0
+                      },
+                      {
+                        "Name": "ת",
+                        "Entity": "תשובת מחלק",
+                        "Type": 0
+                      }
+                    ],
+                    "Select": [
+                      {
+                        "Measure": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Source": "m"
+                            }
+                          },
+                          "Property": "DC_Ans_Public"
+                        },
+                        "Name": "Measures (2).DC_Ans_Public",
+                        "NativeReferenceName": "הספק מתקני ייצור"
+                      },
+                      {
+                        "Column": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Source": "ת"
+                            }
+                          },
+                          "Property": "הספק"
+                        },
+                        "Name": "תשובת מחלק.הספק",
+                        "NativeReferenceName": "הספק"
+                      },
+                      {
+                        "Column": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Source": "ת"
+                            }
+                          },
+                          "Property": "תשובת מחלק"
+                        },
+                        "Name": "תשובת מחלק.תשובת מחלק",
+                        "NativeReferenceName": "תשובת מחלק"
+                      }
+                    ],
+                    "Where": [
+                      {
+                        "Condition": {
+                          "Not": {
+                            "Expression": {
+                              "In": {
+                                "Expressions": [
+                                  {
+                                    "Column": {
+                                      "Expression": {
+                                        "SourceRef": {
+                                          "Source": "ת"
+                                        }
+                                      },
+                                      "Property": "הספק"
+                                    }
+                                  }
+                                ],
+                                "Values": [
+                                  [
+                                    {
+                                      "Literal": {
+                                        "Value": "null"
+                                      }
+                                    }
+                                  ]
+                                ]
+                              }
+                            }
+                          }
+                        }
+                      }
+                    ],
+                    "OrderBy": [
+                      {
+                        "Direction": 1,
+                        "Expression": {
+                          "Column": {
+                            "Expression": {
+                              "SourceRef": {
+                                "Source": "ת"
+                              }
+                            },
+                            "Property": "הספק"
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "Binding": {
+                    "Primary": {
+                      "Groupings": [
+                        {
+                          "Projections": [
+                            0,
+                            1
+                          ]
+                        }
+                      ]
+                    },
+                    "Secondary": {
+                      "Groupings": [
+                        {
+                          "Projections": [
+                            2
+                          ]
+                        }
+                      ]
+                    },
+                    "DataReduction": {
+                      "DataVolume": 4,
+                      "Primary": {
+                        "Window": {
+                          "Count": 200
+                        }
+                      },
+                      "Secondary": {
+                        "Top": {
+                          "Count": 60
+                        }
+                      }
+                    },
+                    "Version": 1
+                  },
+                  "ExecutionMetricsKind": 1
+                }
+              }
+            ]
+          },
+          "CacheKey": "{\"Commands\":[{\"SemanticQueryDataShapeCommand\":{\"Query\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"Measures (2)\",\"Type\":0},{\"Name\":\"ת\",\"Entity\":\"תשובת מחלק\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"DC_Ans_Public\"},\"Name\":\"Measures (2).DC_Ans_Public\",\"NativeReferenceName\":\"הספק מתקני ייצור\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"ת\"}},\"Property\":\"הספק\"},\"Name\":\"תשובת מחלק.הספק\",\"NativeReferenceName\":\"הספק\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"ת\"}},\"Property\":\"תשובת מחלק\"},\"Name\":\"תשובת מחלק.תשובת מחלק\",\"NativeReferenceName\":\"תשובת מחלק\"}],\"Where\":[{\"Condition\":{\"Not\":{\"Expression\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"ת\"}},\"Property\":\"הספק\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"null\"}}]]}}}}}],\"OrderBy\":[{\"Direction\":1,\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"ת\"}},\"Property\":\"הספק\"}}}]},\"Binding\":{\"Primary\":{\"Groupings\":[{\"Projections\":[0,1]}]},\"Secondary\":{\"Groupings\":[{\"Projections\":[2]}]},\"DataReduction\":{\"DataVolume\":4,\"Primary\":{\"Window\":{\"Count\":200}},\"Secondary\":{\"Top\":{\"Count\":60}}},\"Version\":1},\"ExecutionMetricsKind\":1}}]}",
+          "QueryId": "",
+          "ApplicationContext": {
+            "DatasetId": "37122b7c-0eef-4b6a-b052-a2efa26d39f7",
+            "Sources": [
+              {
+                "ReportId": "6c9253d8-e5cf-4bb5-84fc-86387d3742e1",
+                "VisualId": "b3f6ceea7544b1e38e5c"
+              }
+            ]
+          }
+        }
+      ],
+      "cancelQueries": [],
+      "modelId": 6914316
+    },
+    "headers": {
+      "accept": "application/json, text/plain, */*",
+      "activityid": "3b241965-d661-002b-2462-b8c84ccd8ee5",
+      "content-type": "application/json;charset=UTF-8",
+      "origin": "https://app.powerbi.com",
+      "referer": "https://app.powerbi.com/",
+      "requestid": "d042560e-0030-46aa-e441-34a983fc8171",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36",
+      "x-powerbi-resourcekey": "3a08f049-6ad8-4be4-9ee1-44ed2fdae954",
+      "sec-ch-ua": "\"Chromium\";v=\"145\", \"Not:A-Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    }
+  },
+  {
+    "url": "https://wabi-west-europe-api.analysis.windows.net/public/reports/querydata?synchronous=true",
+    "method": "POST",
+    "body": {
+      "version": "1.0.0",
+      "queries": [
+        {
+          "Query": {
+            "Commands": [
+              {
+                "SemanticQueryDataShapeCommand": {
+                  "Query": {
+                    "Version": 2,
+                    "From": [
+                      {
+                        "Name": "m",
+                        "Entity": "Measures (2)",
+                        "Type": 0
+                      }
+                    ],
+                    "Select": [
+                      {
+                        "Measure": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Source": "m"
+                            }
+                          },
+                          "Property": "DC_Ans_Public"
+                        },
+                        "Name": "Measures (2).DC_Public",
+                        "NativeReferenceName": "הספק"
+                      }
+                    ]
+                  },
+                  "Binding": {
+                    "Primary": {
+                      "Groupings": [
+                        {
+                          "Projections": [
+                            0
+                          ]
+                        }
+                      ]
+                    },
+                    "DataReduction": {
+                      "DataVolume": 3,
+                      "Primary": {
+                        "Top": {}
+                      }
+                    },
+                    "Version": 1
+                  },
+                  "ExecutionMetricsKind": 1
+                }
+              }
+            ]
+          },
+          "CacheKey": "{\"Commands\":[{\"SemanticQueryDataShapeCommand\":{\"Query\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"Measures (2)\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"DC_Ans_Public\"},\"Name\":\"Measures (2).DC_Public\",\"NativeReferenceName\":\"הספק\"}]},\"Binding\":{\"Primary\":{\"Groupings\":[{\"Projections\":[0]}]},\"DataReduction\":{\"DataVolume\":3,\"Primary\":{\"Top\":{}}},\"Version\":1},\"ExecutionMetricsKind\":1}}]}",
+          "QueryId": "",
+          "ApplicationContext": {
+            "DatasetId": "37122b7c-0eef-4b6a-b052-a2efa26d39f7",
+            "Sources": [
+              {
+                "ReportId": "6c9253d8-e5cf-4bb5-84fc-86387d3742e1",
+                "VisualId": "9dcec47980dfccc9d158"
+              }
+            ]
+          }
+        }
+      ],
+      "cancelQueries": [],
+      "modelId": 6914316
+    },
+    "headers": {
+      "accept": "application/json, text/plain, */*",
+      "activityid": "3b241965-d661-002b-2462-b8c84ccd8ee5",
+      "content-type": "application/json;charset=UTF-8",
+      "origin": "https://app.powerbi.com",
+      "referer": "https://app.powerbi.com/",
+      "requestid": "001628b6-9786-7b37-4529-9ce8457dd0d8",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36",
+      "x-powerbi-resourcekey": "3a08f049-6ad8-4be4-9ee1-44ed2fdae954",
+      "sec-ch-ua": "\"Chromium\";v=\"145\", \"Not:A-Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    }
+  },
+  {
+    "url": "https://wabi-west-europe-api.analysis.windows.net/public/reports/querydata?synchronous=true",
+    "method": "POST",
+    "body": {
+      "version": "1.0.0",
+      "queries": [
+        {
+          "Query": {
+            "Commands": [
+              {
+                "SemanticQueryDataShapeCommand": {
+                  "Query": {
+                    "Version": 2,
+                    "From": [
+                      {
+                        "Name": "ת",
+                        "Entity": "תשובת מחלק",
+                        "Type": 0
+                      },
+                      {
+                        "Name": "m",
+                        "Entity": "Measures (2)",
+                        "Type": 0
+                      },
+                      {
+                        "Name": "c",
+                        "Entity": "Calendar",
+                        "Type": 0
+                      }
+                    ],
+                    "Select": [
+                      {
+                        "Column": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Source": "ת"
+                            }
+                          },
+                          "Property": "תשובת מחלק"
+                        },
+                        "Name": "תשובת מחלק.תשובת המחלק למבקש החיבור (משימה  0470+0449)"
+                      },
+                      {
+                        "Measure": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Source": "m"
+                            }
+                          },
+                          "Property": "DC_Ans_Public"
+                        },
+                        "Name": "Measures (2).DC_Public",
+                        "NativeReferenceName": "הספק"
+                      },
+                      {
+                        "HierarchyLevel": {
+                          "Expression": {
+                            "Hierarchy": {
+                              "Expression": {
+                                "SourceRef": {
+                                  "Source": "c"
+                                }
+                              },
+                              "Hierarchy": "Year Hierarchy"
+                            }
+                          },
+                          "Level": "Year"
+                        },
+                        "Name": "Calendar.Year Hierarchy.Year",
+                        "NativeReferenceName": "Year Hierarchy Year"
+                      },
+                      {
+                        "HierarchyLevel": {
+                          "Expression": {
+                            "Hierarchy": {
+                              "Expression": {
+                                "SourceRef": {
+                                  "Source": "c"
+                                }
+                              },
+                              "Hierarchy": "Year Hierarchy"
+                            }
+                          },
+                          "Level": "חודש"
+                        },
+                        "Name": "Calendar.Year Hierarchy.חודש",
+                        "NativeReferenceName": "Year Hierarchy חודש"
+                      },
+                      {
+                        "HierarchyLevel": {
+                          "Expression": {
+                            "Hierarchy": {
+                              "Expression": {
+                                "SourceRef": {
+                                  "Source": "c"
+                                }
+                              },
+                              "Hierarchy": "Year Hierarchy"
+                            }
+                          },
+                          "Level": "יום"
+                        },
+                        "Name": "Calendar.Year Hierarchy.יום",
+                        "NativeReferenceName": "Year Hierarchy יום"
+                      }
+                    ],
+                    "Where": [
+                      {
+                        "Condition": {
+                          "Comparison": {
+                            "ComparisonKind": 1,
+                            "Left": {
+                              "Measure": {
+                                "Expression": {
+                                  "SourceRef": {
+                                    "Source": "m"
+                                  }
+                                },
+                                "Property": "DC_Ans_Public"
+                              }
+                            },
+                            "Right": {
+                              "Literal": {
+                                "Value": "0L"
+                              }
+                            }
+                          }
+                        },
+                        "Target": [
+                          {
+                            "HierarchyLevel": {
+                              "Expression": {
+                                "Hierarchy": {
+                                  "Expression": {
+                                    "SourceRef": {
+                                      "Source": "c"
+                                    }
+                                  },
+                                  "Hierarchy": "Year Hierarchy"
+                                }
+                              },
+                              "Level": "Year"
+                            }
+                          },
+                          {
+                            "HierarchyLevel": {
+                              "Expression": {
+                                "Hierarchy": {
+                                  "Expression": {
+                                    "SourceRef": {
+                                      "Source": "c"
+                                    }
+                                  },
+                                  "Hierarchy": "Year Hierarchy"
+                                }
+                              },
+                              "Level": "חודש"
+                            }
+                          },
+                          {
+                            "HierarchyLevel": {
+                              "Expression": {
+                                "Hierarchy": {
+                                  "Expression": {
+                                    "SourceRef": {
+                                      "Source": "c"
+                                    }
+                                  },
+                                  "Hierarchy": "Year Hierarchy"
+                                }
+                              },
+                              "Level": "יום"
+                            }
+                          },
+                          {
+                            "Column": {
+                              "Expression": {
+                                "SourceRef": {
+                                  "Source": "ת"
+                                }
+                              },
+                              "Property": "תשובת מחלק"
+                            }
+                          }
+                        ]
+                      }
+                    ],
+                    "OrderBy": [
+                      {
+                        "Direction": 1,
+                        "Expression": {
+                          "HierarchyLevel": {
+                            "Expression": {
+                              "Hierarchy": {
+                                "Expression": {
+                                  "SourceRef": {
+                                    "Source": "c"
+                                  }
+                                },
+                                "Hierarchy": "Year Hierarchy"
+                              }
+                            },
+                            "Level": "Year"
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "Binding": {
+                    "Primary": {
+                      "Groupings": [
+                        {
+                          "Projections": [
+                            1,
+                            2
+                          ]
+                        }
+                      ]
+                    },
+                    "Secondary": {
+                      "Groupings": [
+                        {
+                          "Projections": [
+                            0
+                          ]
+                        }
+                      ]
+                    },
+                    "DataReduction": {
+                      "DataVolume": 4,
+                      "Primary": {
+                        "Window": {
+                          "Count": 200
+                        }
+                      },
+                      "Secondary": {
+                        "Top": {
+                          "Count": 60
+                        }
+                      }
+                    },
+                    "Version": 1
+                  },
+                  "ExecutionMetricsKind": 1
+                }
+              }
+            ]
+          },
+          "CacheKey": "{\"Commands\":[{\"SemanticQueryDataShapeCommand\":{\"Query\":{\"Version\":2,\"From\":[{\"Name\":\"ת\",\"Entity\":\"תשובת מחלק\",\"Type\":0},{\"Name\":\"m\",\"Entity\":\"Measures (2)\",\"Type\":0},{\"Name\":\"c\",\"Entity\":\"Calendar\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"ת\"}},\"Property\":\"תשובת מחלק\"},\"Name\":\"תשובת מחלק.תשובת המחלק למבקש החיבור (משימה  0470+0449)\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"DC_Ans_Public\"},\"Name\":\"Measures (2).DC_Public\",\"NativeReferenceName\":\"הספק\"},{\"HierarchyLevel\":{\"Expression\":{\"Hierarchy\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Hierarchy\":\"Year Hierarchy\"}},\"Level\":\"Year\"},\"Name\":\"Calendar.Year Hierarchy.Year\",\"NativeReferenceName\":\"Year Hierarchy Year\"},{\"HierarchyLevel\":{\"Expression\":{\"Hierarchy\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Hierarchy\":\"Year Hierarchy\"}},\"Level\":\"חודש\"},\"Name\":\"Calendar.Year Hierarchy.חודש\",\"NativeReferenceName\":\"Year Hierarchy חודש\"},{\"HierarchyLevel\":{\"Expression\":{\"Hierarchy\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Hierarchy\":\"Year Hierarchy\"}},\"Level\":\"יום\"},\"Name\":\"Calendar.Year Hierarchy.יום\",\"NativeReferenceName\":\"Year Hierarchy יום\"}],\"Where\":[{\"Condition\":{\"Comparison\":{\"ComparisonKind\":1,\"Left\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"DC_Ans_Public\"}},\"Right\":{\"Literal\":{\"Value\":\"0L\"}}}},\"Target\":[{\"HierarchyLevel\":{\"Expression\":{\"Hierarchy\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Hierarchy\":\"Year Hierarchy\"}},\"Level\":\"Year\"}},{\"HierarchyLevel\":{\"Expression\":{\"Hierarchy\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Hierarchy\":\"Year Hierarchy\"}},\"Level\":\"חודש\"}},{\"HierarchyLevel\":{\"Expression\":{\"Hierarchy\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Hierarchy\":\"Year Hierarchy\"}},\"Level\":\"יום\"}},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"ת\"}},\"Property\":\"תשובת מחלק\"}}]}],\"OrderBy\":[{\"Direction\":1,\"Expression\":{\"HierarchyLevel\":{\"Expression\":{\"Hierarchy\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Hierarchy\":\"Year Hierarchy\"}},\"Level\":\"Year\"}}}]},\"Binding\":{\"Primary\":{\"Groupings\":[{\"Projections\":[1,2]}]},\"Secondary\":{\"Groupings\":[{\"Projections\":[0]}]},\"DataReduction\":{\"DataVolume\":4,\"Primary\":{\"Window\":{\"Count\":200}},\"Secondary\":{\"Top\":{\"Count\":60}}},\"Version\":1},\"ExecutionMetricsKind\":1}}]}",
+          "QueryId": "",
+          "ApplicationContext": {
+            "DatasetId": "37122b7c-0eef-4b6a-b052-a2efa26d39f7",
+            "Sources": [
+              {
+                "ReportId": "6c9253d8-e5cf-4bb5-84fc-86387d3742e1",
+                "VisualId": "18a87c903a26e40a3c11"
+              }
+            ]
+          }
+        }
+      ],
+      "cancelQueries": [],
+      "modelId": 6914316
+    },
+    "headers": {
+      "accept": "application/json, text/plain, */*",
+      "activityid": "3b241965-d661-002b-2462-b8c84ccd8ee5",
+      "content-type": "application/json;charset=UTF-8",
+      "origin": "https://app.powerbi.com",
+      "referer": "https://app.powerbi.com/",
+      "requestid": "948bcc7c-20d8-2490-9504-ea0578fbd296",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36",
+      "x-powerbi-resourcekey": "3a08f049-6ad8-4be4-9ee1-44ed2fdae954",
+      "sec-ch-ua": "\"Chromium\";v=\"145\", \"Not:A-Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    }
+  },
+  {
+    "url": "https://wabi-west-europe-api.analysis.windows.net/public/reports/querydata?synchronous=true",
+    "method": "POST",
+    "body": {
+      "version": "1.0.0",
+      "queries": [
+        {
+          "Query": {
+            "Commands": [
+              {
+                "SemanticQueryDataShapeCommand": {
+                  "Query": {
+                    "Version": 2,
+                    "From": [
+                      {
+                        "Name": "ת",
+                        "Entity": "תשובת מחלק",
+                        "Type": 0
+                      },
+                      {
+                        "Name": "ל",
+                        "Entity": "למס",
+                        "Type": 0
+                      },
+                      {
+                        "Name": "m",
+                        "Entity": "Measures (2)",
+                        "Type": 0
+                      }
+                    ],
+                    "Select": [
+                      {
+                        "Column": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Source": "ת"
+                            }
+                          },
+                          "Property": "תשובת מחלק"
+                        },
+                        "Name": "תשובת מחלק.תשובת המחלק למבקש החיבור (משימה  0470+0449)"
+                      },
+                      {
+                        "Column": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Source": "ל"
+                            }
+                          },
+                          "Property": "שם מחוז"
+                        },
+                        "Name": "למס.שם מחוז",
+                        "NativeReferenceName": "שם מחוז"
+                      },
+                      {
+                        "Measure": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Source": "m"
+                            }
+                          },
+                          "Property": "DC_Ans_Public"
+                        },
+                        "Name": "Measures (2).DC_Public",
+                        "NativeReferenceName": "הספק"
+                      }
+                    ],
+                    "Where": [
+                      {
+                        "Condition": {
+                          "Not": {
+                            "Expression": {
+                              "In": {
+                                "Expressions": [
+                                  {
+                                    "Column": {
+                                      "Expression": {
+                                        "SourceRef": {
+                                          "Source": "ל"
+                                        }
+                                      },
+                                      "Property": "שם מחוז"
+                                    }
+                                  }
+                                ],
+                                "Values": [
+                                  [
+                                    {
+                                      "Literal": {
+                                        "Value": "null"
+                                      }
+                                    }
+                                  ]
+                                ]
+                              }
+                            }
+                          }
+                        }
+                      }
+                    ],
+                    "OrderBy": [
+                      {
+                        "Direction": 2,
+                        "Expression": {
+                          "Measure": {
+                            "Expression": {
+                              "SourceRef": {
+                                "Source": "m"
+                              }
+                            },
+                            "Property": "DC_Ans_Public"
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "Binding": {
+                    "Primary": {
+                      "Groupings": [
+                        {
+                          "Projections": [
+                            1,
+                            2
+                          ]
+                        }
+                      ]
+                    },
+                    "Secondary": {
+                      "Groupings": [
+                        {
+                          "Projections": [
+                            0
+                          ]
+                        }
+                      ]
+                    },
+                    "DataReduction": {
+                      "DataVolume": 4,
+                      "Primary": {
+                        "Window": {
+                          "Count": 200
+                        }
+                      },
+                      "Secondary": {
+                        "Top": {
+                          "Count": 60
+                        }
+                      }
+                    },
+                    "Version": 1
+                  },
+                  "ExecutionMetricsKind": 1
+                }
+              }
+            ]
+          },
+          "CacheKey": "{\"Commands\":[{\"SemanticQueryDataShapeCommand\":{\"Query\":{\"Version\":2,\"From\":[{\"Name\":\"ת\",\"Entity\":\"תשובת מחלק\",\"Type\":0},{\"Name\":\"ל\",\"Entity\":\"למס\",\"Type\":0},{\"Name\":\"m\",\"Entity\":\"Measures (2)\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"ת\"}},\"Property\":\"תשובת מחלק\"},\"Name\":\"תשובת מחלק.תשובת המחלק למבקש החיבור (משימה  0470+0449)\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"ל\"}},\"Property\":\"שם מחוז\"},\"Name\":\"למס.שם מחוז\",\"NativeReferenceName\":\"שם מחוז\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"DC_Ans_Public\"},\"Name\":\"Measures (2).DC_Public\",\"NativeReferenceName\":\"הספק\"}],\"Where\":[{\"Condition\":{\"Not\":{\"Expression\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"ל\"}},\"Property\":\"שם מחוז\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"null\"}}]]}}}}}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"DC_Ans_Public\"}}}]},\"Binding\":{\"Primary\":{\"Groupings\":[{\"Projections\":[1,2]}]},\"Secondary\":{\"Groupings\":[{\"Projections\":[0]}]},\"DataReduction\":{\"DataVolume\":4,\"Primary\":{\"Window\":{\"Count\":200}},\"Secondary\":{\"Top\":{\"Count\":60}}},\"Version\":1},\"ExecutionMetricsKind\":1}}]}",
+          "QueryId": "",
+          "ApplicationContext": {
+            "DatasetId": "37122b7c-0eef-4b6a-b052-a2efa26d39f7",
+            "Sources": [
+              {
+                "ReportId": "6c9253d8-e5cf-4bb5-84fc-86387d3742e1",
+                "VisualId": "a2a64d1357d4513a097e"
+              }
+            ]
+          }
+        }
+      ],
+      "cancelQueries": [],
+      "modelId": 6914316
+    },
+    "headers": {
+      "accept": "application/json, text/plain, */*",
+      "activityid": "3b241965-d661-002b-2462-b8c84ccd8ee5",
+      "content-type": "application/json;charset=UTF-8",
+      "origin": "https://app.powerbi.com",
+      "referer": "https://app.powerbi.com/",
+      "requestid": "75092adc-4dcd-94db-8a45-eaafb3b40eab",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36",
+      "x-powerbi-resourcekey": "3a08f049-6ad8-4be4-9ee1-44ed2fdae954",
+      "sec-ch-ua": "\"Chromium\";v=\"145\", \"Not:A-Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    }
+  },
+  {
+    "url": "https://wabi-west-europe-api.analysis.windows.net/public/reports/querydata?synchronous=true",
+    "method": "POST",
+    "body": {
+      "version": "1.0.0",
+      "queries": [
+        {
+          "Query": {
+            "Commands": [
+              {
+                "SemanticQueryDataShapeCommand": {
+                  "Query": {
+                    "Version": 2,
+                    "From": [
+                      {
+                        "Name": "m",
+                        "Entity": "Measures (2)",
+                        "Type": 0
+                      }
+                    ],
+                    "Select": [
+                      {
+                        "Measure": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Source": "m"
+                            }
+                          },
+                          "Property": "DataASK"
+                        },
+                        "Name": "Measures (2).DataASK",
+                        "NativeReferenceName": "DataASK"
+                      }
+                    ]
+                  },
+                  "Binding": {
+                    "Primary": {
+                      "Groupings": [
+                        {
+                          "Projections": [
+                            0
+                          ]
+                        }
+                      ]
+                    },
+                    "DataReduction": {
+                      "DataVolume": 3,
+                      "Primary": {
+                        "Top": {}
+                      }
+                    },
+                    "Version": 1
+                  },
+                  "ExecutionMetricsKind": 1
+                }
+              }
+            ]
+          },
+          "CacheKey": "{\"Commands\":[{\"SemanticQueryDataShapeCommand\":{\"Query\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"Measures (2)\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"DataASK\"},\"Name\":\"Measures (2).DataASK\",\"NativeReferenceName\":\"DataASK\"}]},\"Binding\":{\"Primary\":{\"Groupings\":[{\"Projections\":[0]}]},\"DataReduction\":{\"DataVolume\":3,\"Primary\":{\"Top\":{}}},\"Version\":1},\"ExecutionMetricsKind\":1}}]}",
+          "QueryId": "",
+          "ApplicationContext": {
+            "DatasetId": "37122b7c-0eef-4b6a-b052-a2efa26d39f7",
+            "Sources": [
+              {
+                "ReportId": "6c9253d8-e5cf-4bb5-84fc-86387d3742e1",
+                "VisualId": "90bc07eddbacf3ebc4c2"
+              }
+            ]
+          }
+        }
+      ],
+      "cancelQueries": [],
+      "modelId": 6914316
+    },
+    "headers": {
+      "accept": "application/json, text/plain, */*",
+      "activityid": "3b241965-d661-002b-2462-b8c84ccd8ee5",
+      "content-type": "application/json;charset=UTF-8",
+      "origin": "https://app.powerbi.com",
+      "referer": "https://app.powerbi.com/",
+      "requestid": "96bcf047-761e-a1a3-e159-aa990131f772",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36",
+      "x-powerbi-resourcekey": "3a08f049-6ad8-4be4-9ee1-44ed2fdae954",
+      "sec-ch-ua": "\"Chromium\";v=\"145\", \"Not:A-Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    }
+  },
+  {
+    "url": "https://wabi-west-europe-api.analysis.windows.net/public/reports/querydata?synchronous=true",
+    "method": "POST",
+    "body": {
+      "version": "1.0.0",
+      "queries": [
+        {
+          "Query": {
+            "Commands": [
+              {
+                "SemanticQueryDataShapeCommand": {
+                  "Query": {
+                    "Version": 2,
+                    "From": [
+                      {
+                        "Name": "m",
+                        "Entity": "Measures (2)",
+                        "Type": 0
+                      }
+                    ],
+                    "Select": [
+                      {
+                        "Column": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Source": "t"
+                            }
+                          },
+                          "Property": "יישוב"
+                        },
+                        "Name": "חיבור לרשת.יישוב"
+                      },
+                      {
+                        "Column": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Source": "t"
+                            }
+                          },
+                          "Property": "הספק"
+                        },
+                        "Name": "חיבור לרשת.הספק"
+                      },
+                      {
+                        "Column": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Source": "t"
+                            }
+                          },
+                          "Property": "מחלק היסטורי "
+                        },
+                        "Name": "חיבור לרשת.מחלק_היסטורי"
+                      },
+                      {
+                        "Measure": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Source": "t"
+                            }
+                          },
+                          "Property": "N"
+                        },
+                        "Name": "חיבור לרשת.N"
+                      }
+                    ]
+                  },
+                  "Binding": {
+                    "Primary": {
+                      "Groupings": [
+                        {
+                          "Projections": [
+                            0,
+                            1,
+                            2,
+                            3
+                          ]
+                        }
+                      ]
+                    },
+                    "DataReduction": {
+                      "DataVolume": 4,
+                      "Primary": {
+                        "Top": {
+                          "Count": 30000
+                        }
+                      }
+                    },
+                    "Version": 1
+                  },
+                  "ExecutionMetricsKind": 1
+                }
+              }
+            ]
+          },
+          "CacheKey": "{\"Commands\":[{\"SemanticQueryDataShapeCommand\":{\"Query\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"Measures (2)\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"MaxDataASK\"},\"Name\":\"Measures (2).MaxDataASK\",\"NativeReferenceName\":\"MaxDataASK\"}]},\"Binding\":{\"Primary\":{\"Groupings\":[{\"Projections\":[0]}]},\"DataReduction\":{\"DataVolume\":3,\"Primary\":{\"Top\":{}}},\"Version\":1},\"ExecutionMetricsKind\":1}}]}",
+          "QueryId": "",
+          "ApplicationContext": {
+            "DatasetId": "37122b7c-0eef-4b6a-b052-a2efa26d39f7",
+            "Sources": [
+              {
+                "ReportId": "6c9253d8-e5cf-4bb5-84fc-86387d3742e1",
+                "VisualId": "f0453b0876ee6c7077f3"
+              }
+            ]
+          }
+        }
+      ],
+      "cancelQueries": [],
+      "modelId": 6914316
+    },
+    "headers": {
+      "accept": "*/*",
+      "content-type": "application/json",
+      "origin": "https://app.powerbi.com",
+      "referer": "https://app.powerbi.com/",
+      "requestid": "787039e2-3b32-9045-8603-28e9f970642c, 787039e2-3b32-9045-8603-28e9f970642c",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36",
+      "x-powerbi-resourcekey": "3a08f049-6ad8-4be4-9ee1-44ed2fdae954, 3a08f049-6ad8-4be4-9ee1-44ed2fdae954",
+      "activityid": "3b241965-d661-002b-2462-b8c84ccd8ee5",
+      "sec-ch-ua": "\"Chromium\";v=\"145\", \"Not:A-Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"macOS\""
+    }
+  }
+]

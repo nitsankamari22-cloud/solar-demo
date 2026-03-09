@@ -1,0 +1,53 @@
+{
+  "jobIds": [
+    "63ba7768-1d2a-408c-95e9-27e9b9364687"
+  ],
+  "results": [
+    {
+      "jobId": "63ba7768-1d2a-408c-95e9-27e9b9364687",
+      "result": {
+        "data": {
+          "timestamp": "2026-03-09T12:02:48.544Z",
+          "rootActivityId": "c95511a4-1003-40fd-9050-fc0f3798be61",
+          "fromCache": false,
+          "dsr": {
+            "DataShapes": [
+              {
+                "odata.error": {
+                  "code": "CouldNotResolveSemanticQueryDefinition",
+                  "source": "User",
+                  "message": {
+                    "lang": "en-US",
+                    "value": "Could not resolve QueryDefinition due to invalid Measure reference 'N' in the SourceEntity ''.'Measures (2)'. This error often happens after the Measure or Entity was renamed or deleted. Please update the query/visual to use the new name or undo the name change."
+                  },
+                  "azure:values": [
+                    {
+                      "timestamp": "2026-03-09T12:02:48.559725Z"
+                    },
+                    {
+                      "additionalMessages": [
+                        {
+                          "Code": "CouldNotResolveSemanticQueryDefinition",
+                          "Severity": "Error",
+                          "Message": "Could not resolve QueryDefinition due to invalid Measure reference 'N' in the SourceEntity ''.'Measures (2)'. This error often happens after the Measure or Entity was renamed or deleted. Please update the query/visual to use the new name or undo the name change."
+                        },
+                        {
+                          "Code": "CouldNotResolveModelReferencesInSemanticQuery",
+                          "Severity": "Error",
+                          "Message": "Could not resolve model references in the Semantic Query.",
+                          "AffectedItems": [
+                            "Measures (2)[N]"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  ]
+}
