@@ -37,13 +37,26 @@ export default function App() {
         className="sticky top-0 z-50">
         <div className="max-w-5xl mx-auto px-5 py-4 flex items-center justify-between">
           <div className="flex items-center gap-3">
-            <div className="w-9 h-9 rounded-xl flex items-center justify-center text-xl"
-              style={{ background: 'var(--accent-dim)', border: '1px solid rgba(245,158,11,0.3)' }}>
-              ☀️
-            </div>
-            <div>
-              <div className="font-bold text-base" style={{ color: 'var(--text-primary)' }}>בודק פוטנציאל סולארי</div>
-              <div className="text-xs font-medium" style={{ color: 'var(--accent)' }}>בדיקת היתכנות מהירה לנכסים בישראל</div>
+            {/* ClearPermit Logo */}
+            <div className="flex items-center gap-2">
+              <div className="w-9 h-9 rounded-xl flex items-center justify-center flex-shrink-0"
+                style={{ background: 'linear-gradient(135deg, #f59e0b, #d97706)', boxShadow: '0 0 12px rgba(245,158,11,0.35)' }}>
+                <svg viewBox="0 0 24 24" fill="none" width="20" height="20">
+                  <path d="M12 2L3 7v5c0 5 4 9.3 9 10 5-.7 9-5 9-10V7L12 2z"
+                    fill="rgba(8,13,24,0.25)" stroke="#080d18" strokeWidth="1.5" strokeLinejoin="round"/>
+                  <path d="M8 12l3 3 5-5" stroke="#080d18" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                  <circle cx="18" cy="5" r="3.5" fill="#f59e0b" stroke="#080d18" strokeWidth="1.2"/>
+                  <line x1="18" y1="3.5" x2="18" y2="2" stroke="#080d18" strokeWidth="1.2" strokeLinecap="round"/>
+                  <line x1="19.8" y1="4" x2="21" y2="3.2" stroke="#080d18" strokeWidth="1.2" strokeLinecap="round"/>
+                  <line x1="20" y1="5.8" x2="21.5" y2="5.8" stroke="#080d18" strokeWidth="1.2" strokeLinecap="round"/>
+                </svg>
+              </div>
+              <div>
+                <div className="font-black text-base tracking-tight" style={{ color: 'var(--text-primary)', letterSpacing: '-0.02em' }}>
+                  Clear<span style={{ color: 'var(--accent)' }}>Permit</span>
+                </div>
+                <div className="text-xs font-medium" style={{ color: 'var(--text-muted)' }}>בדיקת היתכנות סולארית</div>
+              </div>
             </div>
           </div>
           {results && (
